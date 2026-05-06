@@ -1,0 +1,89 @@
+#habilidades {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: blueviolet;
+    background-color: #000000d5;
+    padding: 280px;
+    padding-top: 90px;
+    padding-bottom: 300px;
+}
+
+.fotos-hab {
+    display: flex;
+    gap: 10px;
+}
+
+#habilidades img {
+    height: 300px;
+    width: 300px;;
+    margin-top: 50px;
+}
+
+.html img:hover p {
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    font-size: 15px;
+    margin-top: 10px;
+    padding: 20px;
+    text-align: left;
+    background-color: black;
+    border: white 1px solid;
+}
+
+.js p {
+    background-color: rgba(0, 0, 0, 0.397);
+    color: white;
+    padding: 15px;
+    border: white 1px solid;
+    border-radius: 20px;
+    text-align: left;
+    width: 250px;
+    transition: 0.4s all ease;
+}
+
+.css p {
+    background-color: rgba(0, 0, 0, 0.397);
+    color: white;
+    padding: 15px;
+    border: white 1px solid;
+    border-radius: 20px;
+    text-align: left;
+    width: 250px;
+    transition: 0.1s all ease-in-out;
+}
+
+.html p {
+    background-color: rgba(0, 0, 0, 0.397);
+    color: white;
+    padding: 15px;
+    border: white 1px solid;
+    border-radius: 20px;
+    text-align: left;
+    width: 250px;
+    transition: 0.1s all ease-in-out;
+}
+
+#habilidades p {
+   margin-left: 100px;
+}
+
+#habilidades p:hover {
+    transition: 0.4s all ease-in-out;
+    transform: matrix(1, 0, 0.0, 1, 0, 0); scale: 1.2;
+}
+
+
+.fotos-hab :nth-child(1) {
+    transition-delay: 600ms;
+}
+
+.fotos-hab :nth-child(2) {
+    transition-delay: 1000ms;
+}
+
+.fotos-hab :nth-child(3) {
+    transition-delay: 1400ms;
+}

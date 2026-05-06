@@ -1,0 +1,53 @@
+#projetos {
+    background-image: linear-gradient(to bottom, #000000d5, #400064, #000000d5);
+    text-align: center;
+    padding-bottom: 300px;
+    padding-top: 80px;
+}
+
+#projetos h1 {
+   
+    color: blueviolet;
+    
+}
+
+
+#div-caixa {    
+    text-align: center;
+    display: inline-block;
+     align-items: center;
+    height:100px;
+    width: 100px;
+    padding: 100px;
+    margin-top: 80px;
+    margin-left: 50px;
+    background-color: rgba(0, 0, 0, 0.336);
+    color: white;
+    border: white 1px solid;
+    border-radius: 20px;
+    box-shadow: black 5px 5px 30px;
+}
+
+.div-caixa p {
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: white;
+}
+
+#projetos :nth-child(2) {
+    transition-delay: 400ms;    
+}
+
+#projetos :nth-child(3) {
+    transition-delay: 700ms;    
+}
+
+#projetos :nth-child(4) {
+    transition-delay: 1000ms;    
+}
+
+#projetos :nth-child(5) {
+    transition-delay: 1300ms;    
+}
